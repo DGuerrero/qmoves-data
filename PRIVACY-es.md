@@ -2,9 +2,9 @@
 
 [Read in English](https://github.com/DGuerrero/qmoves-data/blob/main/PRIVACY.md)
 
-*Última actualización: 22 de noviembre de 2026*
+*Última actualización: 4 de diciembre de 2026*
 
-Rutalo es una app de transporte público para Bilbao, Donostia / San Sebastián, Vitoria-Gasteiz y Madrid. Está diseñada para recopilar lo mínimo
+Rutalo es una app de transporte público para Bilbao, Donostia / San Sebastián, Vitoria-Gasteiz, Madrid y Barcelona. Está diseñada para recopilar lo mínimo
 posible: sin cuentas, sin publicidad y sin nada que te identifique.
 
 ## Qué recopilamos
@@ -56,7 +56,8 @@ cualquier solicitud por internet, el servidor ve tu dirección IP y datos técni
 | :--- | :--- | :--- |
 | Horarios, paradas y lugares | GitHub (github.com) | En el primer arranque y cuando hay una versión más reciente |
 | Horas de salida en directo y avisos del servicio | Datos abiertos del Gobierno Vasco (opendata.euskadi.eus) y Renfe (gtfsrt.renfe.com) | Horas en directo mientras consultas salidas o viajes; avisos cada pocos minutos mientras la app está abierta |
-| Llegadas y avisos de la EMT, y bicis y anclajes de BiciMAD (solo Madrid) | Un servidor intermedio de Rutalo en Cloudflare (rutalo-live.rutalo-live-proxy.workers.dev), que pide los datos a la EMT de Madrid (MobilityLabs) y no guarda quién los pide | Mientras consultas salidas, el mapa o viajes en Madrid |
+| Llegadas y avisos de la EMT, y bicis y anclajes de BiciMAD (Madrid); llegadas de los autobuses de TMB, tiempos en directo y avisos de FGC y la lista de estaciones de Bicing (Barcelona) | Un servidor intermedio de Rutalo en Cloudflare (rutalo-live.rutalo-live-proxy.workers.dev), que pide los datos a la EMT de Madrid (MobilityLabs), TMB, FGC y Bicing y no guarda quién los pide | Mientras consultas salidas, el mapa o viajes en Madrid o Barcelona |
+| Bicis y anclajes libres de Bicing (solo Barcelona) | Bicing (barcelona.publicbikesystem.net) | Mientras el mapa o las salidas de Barcelona están en pantalla |
 | Teselas del mapa | OpenFreeMap (tiles.openfreemap.org) | Mientras el mapa está en pantalla |
 | Informes de errores y, si aceptaste, estadísticas de uso | Google Firebase | Como se describe arriba |
 
