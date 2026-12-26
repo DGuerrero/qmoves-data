@@ -2,7 +2,7 @@
 
 [Leer en español](https://github.com/DGuerrero/qmoves-data/blob/main/PRIVACY-es.md)
 
-*Last updated: 4 December 2026*
+*Last updated: 18 December 2026*
 
 Rutalo is a public transport app for Bilbao, Donostia / San Sebastián, Vitoria-Gasteiz, Madrid and Barcelona. It is designed to collect as little as
 possible: no account, no advertising, and nothing that identifies you.
@@ -57,9 +57,10 @@ internet request the server sees your IP address and basic technical details:
 | What | From | When |
 | :--- | :--- | :--- |
 | Timetables, stops and places | GitHub (github.com) | First launch, then when a newer version exists |
-| Live departure times and service alerts | Basque Government open data (opendata.euskadi.eus) and Renfe (gtfsrt.renfe.com) | Live times while you look at departures or trips; alerts every few minutes while the app is open |
-| EMT arrivals and alerts, and BiciMAD bikes and docks (Madrid); TMB bus arrivals, FGC live times and alerts, and the list of Bicing stations (Barcelona) | A Rutalo relay server on Cloudflare (rutalo-live.rutalo-live-proxy.workers.dev), which fetches the data from EMT de Madrid (MobilityLabs), TMB, FGC and Bicing and keeps no record of who asks | While you look at departures, the map or trips in Madrid or Barcelona |
+| Live departure times and service alerts | Basque Government open data (opendata.euskadi.eus), EMT Málaga (gtfs.emtmalaga.es, Málaga only) and Renfe (gtfsrt.renfe.com) | Live times while you look at departures or trips; alerts every few minutes while the app is open |
+| EMT arrivals and alerts, and BiciMAD bikes and docks (Madrid); TMB bus arrivals, FGC live times and alerts, and the list of Bicing stations (Barcelona); the list of Sevici stations (Sevilla) | A Rutalo relay server on Cloudflare (rutalo-live.rutalo-live-proxy.workers.dev), which fetches the data from EMT de Madrid (MobilityLabs), TMB, FGC, Bicing and JCDecaux and keeps no record of who asks | While you look at departures, the map or trips in Madrid, Barcelona or Sevilla |
 | Bicing bikes and free docks (Barcelona only) | Bicing (barcelona.publicbikesystem.net) | While the map or departures are on screen in Barcelona |
+| Sevici bikes and free docks (Sevilla only) | JCDecaux (api.cyclocity.fr) | While the map or departures are on screen in Sevilla |
 | Map tiles | OpenFreeMap (tiles.openfreemap.org) | While the map is on screen |
 | Crash reports and, if you agreed, usage statistics | Google Firebase | As described above |
 
